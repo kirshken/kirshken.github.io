@@ -1,5 +1,5 @@
-@font-face{font-family:"TidyTitle";src:url(assets/TidyTitle.ttf) format("truetype");font-display:swap}
-@font-face{font-family:"Baloo";src:url(assets/Baloo2.ttf) format("truetype");font-weight:400 800;font-display:swap}
+@font-face{font-family:"TidyTitle";src:url(TidyTitle.ttf) format("truetype");font-display:swap}
+@font-face{font-family:"Baloo";src:url(Baloo2.ttf) format("truetype");font-weight:400 800;font-display:swap}
 :root{--cream:#FFF6E6;--paper:#FFFBF3;--ink:#4A2E1E;--soft:#8A6A55;--green:#5BD15B;--green-lip:#2E9B2E;--navy:#20406E;--coral:#F2726B;--sky:#3E8EDE;--shadow:0 6px 0 rgba(74,46,30,.12)}
 *{box-sizing:border-box}
 html,body{margin:0}
