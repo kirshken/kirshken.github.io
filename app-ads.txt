@@ -1,0 +1,3 @@
+# app-ads.txt for Tidy Up!
+# Fill in when the ad accounts exist (the lines come from the AdMob and LevelPlay dashboards), e.g.:
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
